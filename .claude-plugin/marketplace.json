@@ -1,0 +1,28 @@
+{
+  "name": "porter-google-search-console",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-google-search-console",
+      "displayName": "Google Search Console by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Find Google Search Console queries and pages losing clicks. Compare impressions, CTR and average position to distinguish lower visibility from lower click-through rates.",
+      "category": "marketing",
+      "tags": [
+        "google-search-console",
+        "seo",
+        "organic-traffic",
+        "search-queries",
+        "search-console",
+        "search-analytics"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-google-search-console-plugin"
+    }
+  ]
+}
