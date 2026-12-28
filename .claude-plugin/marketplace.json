@@ -22,7 +22,8 @@
         "search-analytics"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-google-search-console-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-google-search-console-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
