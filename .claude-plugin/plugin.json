@@ -1,7 +1,7 @@
 {
   "name": "porter-google-search-console",
   "displayName": "Google Search Console by Porter Metrics",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "license": "LicenseRef-Proprietary",
   "description": "Find Google Search Console queries and pages losing clicks. Compare impressions, CTR and average position to distinguish lower visibility from lower click-through rates.",
   "author": {
