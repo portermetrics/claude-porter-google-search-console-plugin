@@ -10,7 +10,7 @@
       "name": "porter-google-search-console",
       "displayName": "Google Search Console by Porter Metrics",
       "source": "./",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Find Google Search Console queries and pages losing clicks. Compare impressions, CTR and average position to distinguish lower visibility from lower click-through rates.",
       "category": "marketing",
       "tags": [
